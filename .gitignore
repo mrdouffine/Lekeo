@@ -1,0 +1,84 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configurations and extensions used by VS Code.
+# It is recommended to check this into source control for collaboration.
+# .vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+**/ios/Flutter/App.framework
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Flutter/podhelper.rb
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.pub-cache/
+**/.packages
+**/build/
+**/pubspec.lock
+
+# Android related
+**/android/app/local.properties
+**/android/app/GeneratedFlutterStrings.xml
+**/android/key.properties
+**/android/app/src/main/res/values/strings.xml
+**/android/app/src/main/res/values/ids.xml
+**/android/.gradle/
+**/android/build/
+**/android/captures/
+**/android/android.iml
+**/android/local.properties
+**/android/GeneratedFlutterStrings.xml
+
+# iOS related
+**/ios/.generated/
+**/ios/DerivedData/
+**/ios/Pods/
+**/ios/Runner/GeneratedPluginRegistrant.h
+**/ios/Runner/GeneratedPluginRegistrant.m
+**/ios/Podfile.lock
+
+# MacOS related
+**/macos/Flutter/ephemeral/
+**/macos/Pods/
+**/macos/Podfile.lock
+
+# Windows related
+**/windows/flutter/ephemeral/
+
+# Linux related
+**/linux/flutter/ephemeral/
+
+# Web related
+**/lib/generated_plugin_registrant.dart
+
+# Symbolication related
+/app.*.symbols
+
+# Obfuscation related
+/app.*.map.json
+
+# Android Studio plugin generates these
+android-studio-plugin-git-notes.txt
+
+# FlutterFire
+**/lib/firebase_options.dart

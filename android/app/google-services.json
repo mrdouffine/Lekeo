@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "906404836000",
+    "project_id": "lekeo-4d39a",
+    "storage_bucket": "lekeo-4d39a.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:906404836000:android:162516bfc1d5289eff0fc5",
+        "android_client_info": {
+          "package_name": "bogit.lekeo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBuTO4lTSV8D9vp1Us2jeqL7FKD3p6j3jM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:906404836000:android:5fb13271a1304ac2ff0fc5",
+        "android_client_info": {
+          "package_name": "com.bogit.lekeo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBuTO4lTSV8D9vp1Us2jeqL7FKD3p6j3jM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
